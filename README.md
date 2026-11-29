@@ -11,6 +11,7 @@
 - [مدخل الكتاب — من باب الجمعة إلى سؤال الممرّ](manuscript/00-introduction.md)
 - [الفصل الأول — الموقع وتشكّل المدينة](manuscript/01-site-and-city.md)
 - [الفصل الثاني — العمران والعلم في العهدين الموحدي والمريني](manuscript/02-mosque-and-learning.md)
+- [الفصل الثالث — الأسوار والأسواق وحياة السكان](manuscript/03-walls-markets-and-daily-life.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
