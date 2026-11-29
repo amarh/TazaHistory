@@ -19,6 +19,7 @@
 - [الفصل الثامن — تازة وموقعها في تاريخ المغرب](manuscript/08-taza-in-moroccan-history.md)
 - [الفصل التاسع — فلاحة تازة وصناعاتها واقتصادها عبر العصور](manuscript/09-agriculture-industry-and-economy.md)
 - [خاتمة عامة — ماذا أضافت تازة إلى تاريخ المغرب؟](manuscript/10-conclusion.md)
+- [ملحق — تازة في الخرائط والتواريخ](manuscript/11-maps-and-timeline.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
