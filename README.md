@@ -13,6 +13,7 @@
 - [الفصل الثاني — العمران والعلم في العهدين الموحدي والمريني](manuscript/02-mosque-and-learning.md)
 - [الفصل الثالث — الأسوار والأسواق وحياة السكان](manuscript/03-walls-markets-and-daily-life.md)
 - [الفصل الرابع — الحماية والمقاومة](manuscript/04-protectorate-and-resistance.md)
+- [الفصل الخامس — تازة بعد الاستقلال](manuscript/05-taza-after-independence.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
