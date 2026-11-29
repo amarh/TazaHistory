@@ -9,6 +9,7 @@
 ## مواد المشروع
 
 - [مدخل الكتاب — من باب الجمعة إلى سؤال الممرّ](manuscript/00-introduction.md)
+- [الفصل الأول — الموقع وتشكّل المدينة](manuscript/01-site-and-city.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
