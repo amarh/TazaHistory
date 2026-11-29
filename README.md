@@ -14,6 +14,9 @@
 - [الفصل الثالث — الأسوار والأسواق وحياة السكان](manuscript/03-walls-markets-and-daily-life.md)
 - [الفصل الرابع — الحماية والمقاومة](manuscript/04-protectorate-and-resistance.md)
 - [الفصل الخامس — تازة بعد الاستقلال](manuscript/05-taza-after-independence.md)
+- [الفصل السادس — زوايا تازة وشيوخها وعلماؤها](manuscript/06-zawiyas-and-scholars.md)
+- [الفصل السابع — مجتمع تازة وتحوّلات الحياة اليومية](manuscript/07-taza-society.md)
+- [الفصل الثامن — تازة وموقعها في تاريخ المغرب](manuscript/08-taza-in-moroccan-history.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
