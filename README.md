@@ -17,6 +17,8 @@
 - [الفصل السادس — زوايا تازة وشيوخها وعلماؤها](manuscript/06-zawiyas-and-scholars.md)
 - [الفصل السابع — مجتمع تازة وتحوّلات الحياة اليومية](manuscript/07-taza-society.md)
 - [الفصل الثامن — تازة وموقعها في تاريخ المغرب](manuscript/08-taza-in-moroccan-history.md)
+- [الفصل التاسع — فلاحة تازة وصناعاتها واقتصادها عبر العصور](manuscript/09-agriculture-industry-and-economy.md)
+- [خاتمة عامة — ماذا أضافت تازة إلى تاريخ المغرب؟](manuscript/10-conclusion.md)
 - [محاور البحث](research/project-outline.md)
 - [سجل المصادر والملاحظات](research/sources.md)
 
