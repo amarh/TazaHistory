@@ -86,3 +86,4 @@
 
 - **21 نونبر 2026** — صورة الثريا، وفيديو من داخل الجامع الأعظم، وصورتا تازة السفلى وأسوار باب الجمعة. [الجامع والثريا](../manuscript/02-mosque-and-learning.md) · [باب الجمعة](../manuscript/03-walls-markets-and-daily-life.md) · [تازة السفلى](../manuscript/05-taza-after-independence.md)
 - **22 نونبر 2026** — صورة زيتون تازة وصورة الساحة الخارجية لمعصرة زيت الزيتون. [الفلاحة والصناعة والاقتصاد](../manuscript/09-agriculture-industry-and-economy.md)
+- **23 نونبر 2026** — صورة جبل تازكة من الطريق. [الموقع وتشكّل المدينة](../manuscript/01-site-and-city.md)
