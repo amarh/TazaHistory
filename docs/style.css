@@ -219,8 +219,8 @@ input[type="range"] { cursor: pointer; accent-color: #eccb85; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .book-page {
-  min-height: clamp(22rem, 70vw, 51rem);
   padding: clamp(1rem, 5vw, 4.35rem);
+  padding-block-end: clamp(1rem, 3vw, 2rem);
   color: #263b31;
   font-family: var(--heading-font);
   font-size: clamp(1rem, 1.5vw, 1.17rem);
@@ -231,11 +231,12 @@ input[type="range"] { cursor: pointer; accent-color: #eccb85; }
 .book-page h2 { font-size: clamp(1.65rem, 3vw, 2.6rem); line-height: 1.3; margin: 0 0 .75em; }
 .book-page h3, .book-page h4, .book-page h5 { line-height: 1.45; margin-block: 1.15em .55em; }
 .book-page p { margin: 0 0 .85em; }
+.book-page > :last-child { margin-block-end: 0; }
 .book-page a { color: #265942; text-decoration: underline; text-underline-offset: .15em; }
 .book-page figure { margin: 1.25em 0 0; }
 .book-page img, .book-page video { display: block; max-width: 100%; max-height: min(70vh, 44rem); margin-inline: auto; }
 .book-page figcaption, .book-references { display: block; margin-top: .5em; color: #506357; font-size: .84em; }
-.book-cover { text-align: center; padding-block: clamp(1.8rem, 6vw, 5rem); }
+.book-cover { text-align: center; padding-block-start: clamp(1.8rem, 6vw, 5rem); }
 .book-cover img { width: 100%; margin-block: 1rem; }
 .book-cover h2 { font-size: clamp(2rem, 4.75vw, 3.8rem); }
 .book-contents { padding-inline-start: 1.4em; }
