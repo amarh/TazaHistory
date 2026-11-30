@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15372e">
+  <meta name="description" content="Lisez « Taza entre le Rif et le Moyen Atlas », d’Amar Hammouche, page par page, ou écoutez-le chapitre par chapitre.">
+  <title>Taza entre le Rif et le Moyen Atlas | Amar Hammouche</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="book-data.js"></script>
+  <script defer src="site-copy.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book-icon" viewBox="0 0 24 24"><path d="M12 6c-2.3-2.2-5-2.7-9-2v14c4-.7 6.7-.2 9 2 2.3-2.2 5-2.7 9-2V4c-4-.7-6.7-.2-9 2Zm0 0v14"/></symbol>
+    <symbol id="headphones-icon" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4Zm13 0a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-4Z"/></symbol>
+    <symbol id="file-icon" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm7 0v6h5M8 13h8m-8 4h8"/></symbol>
+    <symbol id="pulse-icon" viewBox="0 0 24 24"><path d="M3 12v1m4-5v8m5-12v16m5-13v10m4-5v1"/></symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause-icon" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+    <symbol id="volume-icon" viewBox="0 0 24 24"><path d="M4 10h4l5-4v12l-5-4H4Zm12-1a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
+    <symbol id="mute-icon" viewBox="0 0 24 24"><path d="M4 10h4l5-4v12l-5-4H4Zm12 0 5 5m0-5-5 5"/></symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"><svg><use href="#book-icon"></use></svg></span>
+        <span><span data-copy="title">Taza entre le Rif et le Moyen Atlas</span><small data-copy="author">Amar Hammouche</small></span>
+      </a>
+      <nav class="section-nav" aria-label="Sections du site" data-label="sections">
+        <a href="#reader" data-read-mode><svg aria-hidden="true"><use href="#book-icon"></use></svg><span data-copy="read">Lecture</span></a>
+        <a href="#listening" data-open-player><svg aria-hidden="true"><use href="#headphones-icon"></use></svg><span data-copy="listen">Écoute</span></a>
+      </nav>
+      <div class="header-actions">
+        <nav class="languages" aria-label="Langue du livre et de l’interface" data-label="languages">
+          <a href="?lang=fr" hreflang="fr" lang="fr" data-language="fr" aria-current="page">Français</a>
+          <a href="?lang=ar" hreflang="ar" lang="ar" dir="rtl" data-language="ar">العربية</a>
+          <a href="?lang=en" hreflang="en" lang="en" data-language="en">English</a>
+        </nav>
+        <a class="pdf-link" id="pdf-link" href="assets/fr/book.pdf" type="application/pdf" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#file-icon"></use></svg><bdi data-copy="pdf">PDF</bdi>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="book-title">
+      <div class="frame hero-content">
+        <p class="hero-author" data-copy="author">Amar Hammouche</p>
+        <h1 id="book-title" data-copy="title">Taza entre le Rif et le Moyen Atlas</h1>
+        <ul class="hero-titles" aria-label="Titres du livre en arabe et en anglais" role="list">
+          <li lang="ar"><bdi dir="rtl">تازة بين الريف والأطلس المتوسط</bdi></li>
+          <li lang="en">Taza Between the Rif and the Middle Atlas</li>
+        </ul>
+        <p class="hero-subtitle" data-copy="subtitle">Histoire, patrimoine et société</p>
+        <div class="hero-actions">
+          <a class="hero-read" href="#reader" data-read-mode><svg aria-hidden="true"><use href="#book-icon"></use></svg><span data-copy="heroRead">Lire le livre</span></a>
+          <a class="hero-listen" href="#listening" data-open-player><svg aria-hidden="true"><use href="#headphones-icon"></use></svg><span data-copy="heroListen">Écouter le livre</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="frame workspace" id="book-workspace">
+      <aside class="listening" id="listening" aria-labelledby="listen-title">
+        <div class="panel-heading">
+          <span class="panel-icon"><svg><use href="#headphones-icon"></use></svg></span>
+          <div><h2 id="listen-title" data-copy="listen">Écoute</h2><p id="audio-count"></p></div>
+          <button class="mobile-toggle" id="toggle-player" type="button" aria-expanded="false" aria-controls="player-body" data-copy="showPlayer">Afficher le lecteur</button>
+        </div>
+        <div id="player-body">
+          <section class="transport" aria-label="Commandes audio" data-label="audioControls">
+            <div class="now-playing">
+              <svg><use href="#pulse-icon"></use></svg>
+              <div><p data-copy="selectedTrack">Chapitre sélectionné</p><strong id="current-track" aria-live="polite"></strong></div>
+            </div>
+            <audio id="audio" preload="none"></audio>
+            <div class="transport-buttons" dir="ltr">
+              <button id="back-15" type="button" aria-label="Reculer de 15 secondes" data-label="back">−15</button>
+              <button id="play" class="play-button" type="button" aria-label="Lire" data-label="play">
+                <svg><use href="#play-icon" id="play-symbol"></use></svg>
+              </button>
+              <button id="forward-15" type="button" aria-label="Avancer de 15 secondes" data-label="forward">+15</button>
+            </div>
+            <input type="range" id="audio-progress" dir="ltr" value="0" min="0" max="1" step="0.1" aria-label="Position de lecture audio" data-label="timeline">
+            <div class="times" dir="ltr"><span id="elapsed">0:00</span><span id="duration">0:00</span></div>
+            <div class="audio-options">
+              <div class="volume">
+                <button id="mute" type="button" aria-label="Couper le son" data-label="mute"><svg><use href="#volume-icon" id="volume-symbol"></use></svg></button>
+                <input type="range" id="volume" dir="ltr" value="1" min="0" max="1" step="0.05" aria-label="Volume" data-label="volume">
+              </div>
+              <label class="speed-label" for="speed" data-copy="speed">Vitesse</label>
+              <select id="speed" aria-label="Vitesse de lecture" dir="ltr" data-label="playbackSpeed">
+                <option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option>
+                <option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option>
+              </select>
+            </div>
+            <p id="audio-message" class="status" role="status" hidden></p>
+            <label class="follow-reading"><input id="follow-audio" type="checkbox" checked> <span data-copy="followAudio">Suivre le texte pendant l’écoute</span></label>
+            <p id="follow-status" class="status" role="status" hidden></p>
+          </section>
+          <div class="playlist-heading"><h3 data-copy="playlist">Chapitres audio</h3><label><input id="autoplay-next" type="checkbox" checked> <span data-copy="autoplay">Enchaîner les chapitres</span></label></div>
+          <ol id="playlist" class="playlist"></ol>
+        </div>
+      </aside>
+
+      <section class="reader" id="reader" aria-labelledby="reader-title">
+        <div class="panel-heading">
+          <span class="panel-icon"><svg><use href="#book-icon"></use></svg></span>
+          <div><h2 id="reader-title" data-copy="readBook">Lire le livre</h2><p data-copy="edition">Traduction française de travail</p></div>
+          <label class="chapter-select" for="chapter-select"><span class="visually-hidden" data-copy="contents">Sommaire</span><select id="chapter-select"></select></label>
+        </div>
+        <div class="reader-tools">
+          <div class="page-navigation">
+            <button type="button" data-page-delta="-1" data-copy="previous">Précédente</button>
+            <button type="button" data-page-delta="1" data-copy="next">Suivante</button>
+          </div>
+          <form id="page-form">
+            <label for="page-number" data-copy="page">Page</label>
+            <input type="number" id="page-number" min="1" value="1" inputmode="numeric" required>
+            <span id="page-count"></span>
+          </form>
+          <label class="zoom-label" for="zoom"><span class="visually-hidden" data-copy="zoom">Zoom de la page</span>
+            <select id="zoom"><option value="1" data-copy="fit">Ajuster</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+          </label>
+        </div>
+        <p id="page-status" class="status" role="status" hidden></p>
+        <div class="page-stage" id="page-stage" tabindex="0" aria-label="Page du livre" data-label="pageFrame">
+          <div id="page-sheet" class="page-sheet">
+            <article class="book-page" id="book-page"></article>
+          </div>
+        </div>
+        <div class="reader-bottom">
+          <button type="button" data-page-delta="-1" data-copy="previousPage">Page précédente</button>
+          <span class="bottom-number" id="bottom-number"></span>
+          <button type="button" data-page-delta="1" data-copy="nextPage">Page suivante</button>
+        </div>
+      </section>
+      <noscript><p>Ouvrir le PDF en <a href="assets/fr/book.pdf" lang="fr">français</a>, en <a href="assets/ar/book.pdf" lang="ar">العربية</a> ou en <a href="assets/en/book.pdf" lang="en">English</a>.</p></noscript>
+    </div>
+  </main>
+  <footer class="frame footer"><span id="footer-credit">Taza entre le Rif et le Moyen Atlas · Amar Hammouche</span><span data-copy="audioNote">Voix de synthèse en français</span></footer>
+</body>
+</html>
